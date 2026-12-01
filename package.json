@@ -1,0 +1,17 @@
+
+{
+  "name": "todo-list-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline-first To-Do List Personal Planner Android App",
+  "scripts": {
+    "build": "echo Web application ready"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/android": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  }
+}
