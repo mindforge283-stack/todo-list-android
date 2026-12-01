@@ -1,0 +1,9 @@
+
+{
+  "appId": "com.personalplanner.todolist",
+  "appName": "To-Do List",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
